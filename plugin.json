@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "podcastai",
+  "version": "1.0.1",
+  "description": "Turn one podcast episode into weeks of content. Create captioned Shorts, write show notes, publish your podcast, and schedule posts across YouTube, Instagram, LinkedIn, and X, directly from ChatGPT.",
+  "author": {
+    "name": "Neuroframe, Inc.",
+    "email": "help@podcastai.com",
+    "url": "https://podcastai.com"
+  },
+  "homepage": "https://podcastai.com",
+  "keywords": [
+    "podcast",
+    "podcast hosting",
+    "shorts",
+    "clips",
+    "show notes",
+    "social scheduling",
+    "transcripts",
+    "analytics"
+  ],
+  "repository": "https://github.com/podcastai/chatgpt-plugin",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PodcastAI",
+        "shortDescription": "Turn episodes into content",
+        "longDescription": "Turn one podcast episode into weeks of content.\n\nConnect PodcastAI to ChatGPT to prepare, publish and promote your podcast. Ask ChatGPT to find the strongest moments in an interview, create captioned vertical clips, write your show notes and plan your social calendar.\n\nCREATE SHORTS\nFind compelling moments in your conversations, refine where each clip starts and ends, and create captioned vertical videos. Audio-only episodes get audiograms instead.\n\nPUBLISH YOUR PODCAST\nGenerate episode titles, descriptions, chapters and show notes from your transcript. Review the details, then publish immediately or schedule a release.\n\nMANAGE YOUR SOCIAL CALENDAR\nWrite posts for each platform and schedule Shorts across YouTube, Instagram, LinkedIn and X. Plan several weeks of content at once, then see every post and confirm the schedule in PodcastAI.\n\nSEARCH YOUR CONVERSATIONS\nFind exact quotes, revisit something a guest said or locate a specific discussion in an episode's transcript.\n\nUNDERSTAND YOUR AUDIENCE\nExplore downloads, top episodes, listening apps and the countries your listeners are in. Discover which topics deserve a follow-up.\n\nYOU'RE IN CONTROL\n- Choose which workspace ChatGPT can access and what it can do there. ChatGPT can never do more than your own role allows.\n- You give the final yes before an episode is published or a Short is posted.\n- Revoke access at any time in PodcastAI.\n\nFor people who already have a paid PodcastAI plan. To post to social, connect your accounts in PodcastAI and choose Read, Edit, Publish and Post when you sign in.",
+        "developerName": "Neuroframe, Inc.",
+        "category": "Creativity",
+        "capabilities": [],
+        "websiteURL": "https://podcastai.com",
+        "supportURL": "https://podcastai.com/docs/help/mcp/troubleshoot",
+        "privacyPolicyURL": "https://podcastai.com/privacy",
+        "termsOfServiceURL": "https://podcastai.com/terms",
+        "defaultPrompt": [
+          "Find three moments in my latest episode that would make great Shorts",
+          "Where did my latest guest say their best line? Give me the exact quote",
+          "Write a stronger title and timestamped chapters for my latest episode"
+        ],
+        "brandColor": "#6869FF",
+        "brandColorDark": "#9695FF",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}

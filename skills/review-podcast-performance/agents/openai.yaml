@@ -1,0 +1,10 @@
+interface:
+  display_name: "Review Podcast Performance"
+  short_description: "What is working and what to record next"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI: the user's shows, episodes and Shorts"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

@@ -1,0 +1,10 @@
+interface:
+  display_name: "Publish an Episode"
+  short_description: "Publish or schedule, with your own yes"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI: the user's shows, episodes and Shorts"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

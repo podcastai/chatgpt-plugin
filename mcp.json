@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "podcastai": {
+      "type": "streamable-http",
+      "url": "https://app.podcastai.com/api/v1/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.podcastai.com/oauth/authorize",
+            "tokenUrl": "https://app.podcastai.com/api/v1/oauth/token",
+            "registrationUrl": "https://app.podcastai.com/api/v1/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
