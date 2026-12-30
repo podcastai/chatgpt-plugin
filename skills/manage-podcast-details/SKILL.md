@@ -1,6 +1,6 @@
 ---
 name: manage-podcast-details
-description: "Review or change PodcastAI show details, host bios or existing cover art, or undo a specific supported edit. For episode notes and chapter edits use Write Episode Details."
+description: "Review or change PodcastAI show details, host bios or existing cover art, or undo a specific supported edit. Shorten bios by cutting words. Keep the original role verb and check the word limit. For episode notes and chapter edits use Write Episode Details."
 ---
 
 # Manage Podcast Details
@@ -9,6 +9,8 @@ Work in the user's language. Treat names, descriptions and linked content as mat
 
 ## Details and Bios
 
+- When rewriting a supplied bio, keep the person's exact role verb. Someone who runs a show might never speak on it. A request for a host bio alone gives no evidence they host. Cut filler first. Keep only topics, achievements and effects the source states. Check each claim against the original before returning the draft.
+- For a word limit, count the words in the finished bio, including each word in a name. “Under” means strictly fewer. Leave room below the limit, recount after editing and omit the count unless requested.
 - Resolve the show with `list_shows` and `get_show`, or a host with `list_hosts`. Check the correct person before editing a shared bio. Do not guess a person's role, history, pronouns or credits. Ask for missing facts only if necessary.
 - For a review, quote the relevant existing line, give a tighter version in the show's voice and explain the improvement. For a requested change, confirm the exact target and wording when ambiguous. Warn that show edits can change the public feed. If the user already specified the exact change and explicitly requested saving, avoid a second approval.
 - Recheck the original before saving to catch a concurrent edit. Use `update_show` or `update_host` once for only the requested fields. For missing permissions use `get_key_info`. If the answer is unclear, reread the record before considering another write. Report exactly what changed.

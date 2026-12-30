@@ -1,6 +1,6 @@
 ---
 name: create-a-promotion-kit
-description: "Turn a PodcastAI episode into newsletter copy, guest sharing materials, social captions or a multi-day promotional campaign in chat. Use for drafting and repurposing. For actually scheduling or posting Shorts use Post Shorts."
+description: "Turn a PodcastAI episode into newsletter copy, guest sharing materials, social captions or a multi-day promotional campaign in chat. Promise only what the source delivers. Never infer motives or explanations from an action. For actually scheduling or posting Shorts use Post Shorts."
 ---
 
 # Create a Promotion Kit
@@ -14,6 +14,8 @@ Draft only in chat. Never save, upload, contact anyone, start paid work, make a 
 - Use `list_clips` for existing Shorts if relevant. Match each suggestion to a real moment by number and time. A new idea for a clip is only a suggestion. If the user wants to use words already written, check `get_clip_posts` when permitted.
 
 ## Make Each Piece Useful on Its Own
+
+Check each hook and blurb against the requested source on its own. What could a listener expect to learn? Only promise a reason, process or outcome if a passage actually gives it. If a guest promised something, say what they promised. Leave out why they chose it and whether they delivered unless the source says so. Keep uncertain facts open even in questions. Replace unsupported teasers with a concrete detail from the recording.
 
 Give only the requested pieces. For a general kit, start with the listener's most interesting question, then give a short email with subject and preview, a guest blurb they can adapt, and three social drafts with different angles. Keep source notes and timestamps outside the copy. Never put invented endorsements in a guest's mouth.
 
