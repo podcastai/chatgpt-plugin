@@ -1,6 +1,6 @@
 ---
 name: manage-podcast-details
-description: "Review or change PodcastAI show details, host bios or existing cover art, or undo a specific supported edit. Shorten bios by cutting words. Keep the original role verb and check the word limit. For episode notes and chapter edits use Write Episode Details."
+description: "Review or change PodcastAI show details, host bios or existing cover art, or undo a supported edit. Undo never restores covers or publishing dates. Shorten bios by cutting words. Keep the original role verb and check the word limit. For episode notes and chapter edits use Write Episode Details."
 ---
 
 # Manage Podcast Details
@@ -21,4 +21,6 @@ Use `list_covers` to identify the current picture and available alternatives. Of
 
 ## Undo an Edit
 
-`undo_change` can restore an eligible `update_episode`, `update_show` or `update_host` edit made through this user's connections within 30 days. It cannot restore a cover, published chapters, a publication state or a social post. Check what the user wants undone and use the original undo.change value. Omitting it can undo an unrelated latest edit across shows. Only omit it on a clear request to undo the most recent eligible change across the user's connections. If the target is uncertain, stop. Report restored and skipped fields separately. Preserve newer edits.
+Covers and publishing dates are always excluded. Undo never changes when an episode goes out, even for a scheduled draft. It cannot restore published chapters, publication state or a social post.
+
+`undo_change` can restore an eligible `update_episode`, `update_show` or `update_host` edit made through this user's connections within 30 days. Check what the user wants undone and use the original undo.change value. Omitting it can undo an unrelated latest edit across shows. Only omit it on a clear request to undo the most recent eligible change across the user's connections. If the target is uncertain, stop. Report restored and skipped fields separately. Preserve newer edits.
