@@ -1,6 +1,6 @@
 ---
 name: podcast-strategy
-description: "Use PodcastAI evidence to decide what to record next, choose a follow-up topic or test a new format. For download counts or rankings alone use Review Podcast Performance. For interview questions about one guest use Prepare a Podcast Interview. Show-wide shares and episode counts are separate observations. They establish neither a correlation nor a cause. Compare episodes at the same age. When release ages are unknown, collect a baseline first."
+description: "Use PodcastAI evidence to decide what to record next, choose a follow-up topic or test a new format. For download counts or rankings alone use Review Podcast Performance. For interview questions about one guest use Prepare a Podcast Interview. Show-wide shares and episode counts are separate observations. They establish neither a correlation nor a cause. Compare episodes at the same age. When release ages are unknown, collect a baseline first. For a promotion experiment use Podcast Growth Coach."
 ---
 
 # Podcast Strategy

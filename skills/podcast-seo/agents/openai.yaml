@@ -1,0 +1,12 @@
+interface:
+  display_name: "Podcast SEO"
+  short_description: "Improve search titles and descriptions"
+  default_prompt: "Use $podcast-seo to make a title and opening easier to find without adding claims."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

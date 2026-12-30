@@ -1,6 +1,6 @@
 ---
 name: write-episode-details
-description: "Draft, edit or save PodcastAI titles, show notes, chapters, descriptions, tags and key points. Use transcript questions or exact short phrases for chapter headings. Keep negatives verbatim. Never turn “no” into “lost” or “missing” in titles or chapters. For exact quotes use Find Podcast Quotes."
+description: "Draft, edit or save PodcastAI titles, show notes, chapters, descriptions, tags and key points. Use transcript questions or exact short phrases for chapter headings. Keep negatives verbatim. Never turn “no” into “lost” or “missing” in titles or chapters. For exact quotes use Find Podcast Quotes. For search intent and discoverability use Podcast SEO."
 ---
 
 # Write Episode Details

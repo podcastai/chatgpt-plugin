@@ -1,0 +1,12 @@
+interface:
+  display_name: "Weekly Producer Report"
+  short_description: "Review the past week and open tasks"
+  default_prompt: "Use $weekly-producer-report to summarize the last seven days, open work and one next action."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

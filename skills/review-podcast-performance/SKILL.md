@@ -1,6 +1,6 @@
 ---
 name: review-podcast-performance
-description: "Read PodcastAI analytics, compare confirmed downloads, check reporting windows, listeners, countries or apps, and explain episode rankings. Use Podcast Strategy when the goal is deciding what to record next. Show-wide shares and episode counts are separate observations. They establish neither a correlation nor a cause. Compare episodes at the same age."
+description: "Read PodcastAI analytics, compare confirmed downloads, check reporting windows, listeners, countries or apps, and explain episode rankings. Use Podcast Strategy when the goal is deciding what to record next. Show-wide shares and episode counts are separate observations. They establish neither a correlation nor a cause. Compare episodes at the same age. For a weekly digest with open tasks use Weekly Producer Report."
 ---
 
 # Review Podcast Performance

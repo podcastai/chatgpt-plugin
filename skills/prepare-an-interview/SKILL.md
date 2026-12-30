@@ -1,6 +1,6 @@
 ---
 name: prepare-an-interview
-description: "Prepare a podcast interview, guest brief, follow-up or sequel using past PodcastAI conversations. Find open questions and avoid repeating an earlier interview. For download analysis use Review Podcast Performance."
+description: "Prepare a podcast interview, guest brief, follow-up or sequel using past PodcastAI conversations. Find open questions and avoid repeating an earlier interview. For download analysis use Review Podcast Performance. For checking a bio or verifying a guest identity use Guest Research and Briefing."
 ---
 
 # Prepare a Podcast Interview

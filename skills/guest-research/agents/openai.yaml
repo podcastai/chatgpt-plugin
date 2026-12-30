@@ -1,0 +1,12 @@
+interface:
+  display_name: "Guest Research and Briefing"
+  short_description: "Build a source-backed guest profile"
+  default_prompt: "Use $guest-research to brief me on a guest using only their supplied bio and prior appearances."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

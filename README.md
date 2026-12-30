@@ -72,6 +72,13 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 | Check the calendar | Which posts are still waiting? Did any fail? | [Review the Social Calendar](skills/review-social-calendar/SKILL.md) |
 | Check results | How many downloads were confirmed over the past 30 days? | [Review Podcast Performance](skills/review-podcast-performance/SKILL.md) |
 | Refresh my show | Suggest a shorter host bio without saving it. | [Manage Podcast Details](skills/manage-podcast-details/SKILL.md) |
+| Test one way to reach more listeners | How could we test whether a guest newsletter helps? | [Podcast Growth Coach](skills/podcast-growth-coach/SKILL.md) |
+| Build a source-backed guest profile | What claims in this guest bio can our archive support? | [Guest Research and Briefing](skills/guest-research/SKILL.md) |
+| Turn a recording into a campaign | Turn this episode into a teaser, a carousel and a newsletter. | [Episode Repurposing](skills/episode-repurposing/SKILL.md) |
+| Match the voice of your show | What writing habits should we keep across these three intros? | [Brand Voice](skills/brand-voice/SKILL.md) |
+| Draft a read from approved sponsor copy | Draft a 30-second read using only the approved claims. | [Sponsor Read Assistant](skills/sponsor-read/SKILL.md) |
+| Improve search titles and descriptions | Which natural search phrase fits this episode and why? | [Podcast SEO](skills/podcast-seo/SKILL.md) |
+| Review the past week and open tasks | What changed this week and what still needs my attention? | [Weekly Producer Report](skills/weekly-producer-report/SKILL.md) |
 
 ## Choose Your Access
 
@@ -107,7 +114,7 @@ When PodcastAI transcribes an episode, it sends the audio to Deepgram, whose spe
 
 - The plugin connects only to PodcastAI, at `https://app.podcastai.com`. It holds no password or key, and runs no code on your computer.
 - PodcastAI receives what your assistant sends to do your work, such as a new title, a transcript search or the words of a post. Posts you approve go to the social accounts you connected.
-- The plugin includes 17 written guides. Each one explains how to use the tools available to your connection.
+- The plugin includes 24 written guides. Each one explains how to use the tools available to your connection.
 
 ## Plugin files
 

@@ -1,0 +1,12 @@
+interface:
+  display_name: "Episode Repurposing"
+  short_description: "Turn a recording into a campaign"
+  default_prompt: "Use $episode-repurposing to turn one episode into a campaign with sources and different angles."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

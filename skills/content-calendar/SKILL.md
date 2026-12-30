@@ -1,6 +1,6 @@
 ---
 name: content-calendar
-description: "Draft a multi-day PodcastAI content calendar, launch week, rollout or two weeks of promotion in chat. Use for what to share and when. For existing schedules use Review the Social Calendar. For actually scheduling Shorts use Post Shorts. Use only the requested language for every heading, entry and closing line. In a compact list, omit the closing disclaimer."
+description: "Draft a multi-day PodcastAI content calendar, launch week, rollout or two weeks of promotion in chat. Use for what to share and when. For existing schedules use Review the Social Calendar. For actually scheduling Shorts use Post Shorts. Use only the requested language for every heading, entry and closing line. In a compact list, omit the closing disclaimer. For a month of promotion plan 30 days unless the user names a specific calendar month."
 ---
 
 # Content Calendar
