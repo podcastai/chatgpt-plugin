@@ -13,7 +13,7 @@ Check the premise of each option separately against the requested source. If the
 
 1. Resolve the show and episode with `list_shows` and `list_episodes` as needed. “Latest” means the newest published episode. For a draft use its handle. Read `get_episode` to see what is already there. Keep the person's wording and use prior titles for style, never for facts.
 2. For whole-episode work read all parts of `get_episode_transcript`. If any are missing, identify the gap. A targeted edit can use the relevant passages. With no transcript, limit edits to material the user actually provided or checked. Never invent speakers, numbers or timestamps.
-3. Deliver only the requested fields. Lead with the strongest version. If alternatives are useful, make them distinct and explain the tradeoff in one sentence.
+3. Deliver only the requested fields. Lead with the strongest version. Give distinct alternatives without commentary unless the user asks for a comparison. Keep the same evidence standard in any explanation.
    - Keep titles specific, true and at most 150 characters. Follow the show's capitalization.
    - Open a description on a question, insight or moment a listener will care about. Skip stock introductions and a running-order recap. Match prior human examples. Without them, aim for about 450 characters and stay within 768 for new descriptions.
    - For chapters use the actual topic shifts. The first starts at 0:00. Keep times increasing and within the recording. Use one time and title per line. Give each key point one sentence. Keep direct quotes verbatim with speaker and passage time when known.
