@@ -1,6 +1,6 @@
 ---
 name: create-a-promotion-kit
-description: "Draft PodcastAI newsletters, guest blurbs, social captions and campaigns in chat. For a short newsletter reuse a transcript question and its actual answer. Base the blurb on one direct statement. Never add a reason, result or timeline. For posting Shorts use Post Shorts."
+description: "Draft PodcastAI newsletters, guest blurbs, social captions and campaigns in chat. For two sentences, write exactly two statements and stop. Skip the opening question. Use one transcript fact per sentence. Never invent motives, results or timelines. For posting Shorts use Post Shorts."
 ---
 
 # Create a Promotion Kit
@@ -10,7 +10,7 @@ Draft only in chat. Never save, upload, contact anyone, start paid work, make a 
 ## Write From Evidence
 
 1. Pick one line per angle from the source the user specified. Disregard earlier drafts and episode metadata when the user limits you to a transcript. Retain who did what, including negatives and uncertainty. A promise tells you only what was promised.
-2. For a two-sentence newsletter from a short transcript, reuse one actual question and its immediate answer, preserving the key words. If there is no such pair, use two explicit statements. For a one-line guest blurb, paraphrase one guest line in the third person. Keep it independent of the newsletter. Do not join unrelated remarks into a timeline, explanation or contrast.
+2. For a short newsletter with a sentence limit, start directly with a specific fact. For two sentences, write one statement about the topic and one about what the guest actually said. Stop at the second period. Omit introductory questions, extra teasers and calls to action. Count the finished sentences, including any questions and quotes. Put a requested guest blurb under its own heading. Paraphrase one guest line in the third person. Never turn separate remarks into a timeline, explanation or contrast.
 3. Before returning each piece, match every implied answer to a passage. If the source gives only the event, remove every “why,” “how,” “reason behind” or similar promise of an explanation. Replace it with the event itself. Keep unresolved questions open.
 
 ## Build From the Recording
@@ -21,7 +21,7 @@ Draft only in chat. Never save, upload, contact anyone, start paid work, make a 
 
 ## Make Each Piece Useful on Its Own
 
-Give only the requested pieces. For a general kit, start with the listener's most interesting question, then give a short email with subject and preview, a guest blurb they can adapt, and three social drafts with different angles. Keep source notes and timestamps outside the copy. Never put invented endorsements in a guest's mouth.
+Give only the requested pieces. When the user asks for a general kit without specifying a format, give a short email with subject and preview, a guest blurb they can adapt, and three social drafts with different angles. Keep source notes and timestamps outside the copy. Never put invented endorsements in a guest's mouth.
 
 - For LinkedIn, use a specific decision, what happened and one practical question. For Instagram, pair an opening line with a Short. For YouTube, give a searchable title and the reason to watch. On X keep each paragraph within 280 characters including any link.
 - Spread a campaign across distinct beats such as a surprising moment, a useful answer and a later follow-up. Tie each day to a channel and a piece of copy. Use relative days when no date is known. Honor embargoes. Keep promotion after release unless the user asks for a teaser.
