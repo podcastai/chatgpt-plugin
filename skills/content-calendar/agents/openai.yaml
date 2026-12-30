@@ -1,0 +1,12 @@
+interface:
+  display_name: "Content Calendar"
+  short_description: "Draft a day-by-day plan for one episode"
+  default_prompt: "Use $content-calendar to turn my latest published episode into 14 days of posts. Draft only."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

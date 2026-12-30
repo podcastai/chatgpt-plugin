@@ -1,6 +1,6 @@
 ---
 name: find-podcast-quotes
-description: "Find or fact-check a spoken line in a PodcastAI transcript, identify who said it and when, or trace a topic across episodes. Use for “where did we talk about” and quote requests. For whole episode notes use Write Episode Details."
+description: "Find or verify a specific spoken line, speaker or timestamp in PodcastAI. Use for one quote or where something was said. To compare a topic across episodes use Show Archive Research. For episode notes use Write Episode Details."
 ---
 
 # Find Podcast Quotes

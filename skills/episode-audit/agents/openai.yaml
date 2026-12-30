@@ -1,0 +1,12 @@
+interface:
+  display_name: "Episode Audit"
+  short_description: "Find release blockers and the best next edit"
+  default_prompt: "Use $episode-audit to review my newest draft for blockers and suggest one edit. Keep it in chat."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

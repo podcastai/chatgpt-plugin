@@ -25,6 +25,7 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 - Choisis trois Shorts dans mon dernier épisode publié. Lequel recommandes-tu à quelqu’un qui découvre le podcast ?
 - Prépare une newsletter et un texte que mon invité pourra partager. Garde les deux dans cette conversation.
 - D’après les téléchargements confirmés des 30 derniers jours, quel sujet mérite une suite ?
+- Qu’est-ce qui bloque la sortie de mon épisode ? Prépare ensuite deux semaines de publications sans rien programmer.
 
 </details>
 
@@ -35,6 +36,7 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 - Wähle drei Shorts aus meiner letzten veröffentlichten Folge. Welchen würdest du neuen Hörern zuerst zeigen?
 - Entwirf einen Newsletter und einen kurzen Text für meinen Gast zum Teilen. Lass beides im Chat.
 - Welches Thema verdient eine Fortsetzung? Nutze die bestätigten Downloads der letzten 30 Tage.
+- Was fehlt meiner Folge noch? Entwirf danach Beiträge für zwei Wochen, ohne sie einzuplanen.
 
 </details>
 
@@ -45,6 +47,7 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 - Elige tres Shorts de mi último episodio publicado. ¿Cuál le enseñarías primero a alguien que acaba de descubrir el pódcast?
 - Prepara un boletín y un texto breve que mi invitado pueda compartir. Deja los dos en el chat.
 - Según las descargas confirmadas de los últimos 30 días, ¿qué tema merece una segunda parte?
+- ¿Qué falta para publicar mi episodio? Prepara dos semanas de publicaciones sin programar nada.
 
 </details>
 
@@ -53,17 +56,21 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 | I want to… | Try asking | Guide |
 | --- | --- | --- |
 | See my workspace | Which shows can you see? | [Get Started](skills/get-started/SKILL.md) |
-| Check a draft | What still needs attention before Friday? | [Launch an Episode](skills/launch-an-episode/SKILL.md) |
+| Prepare a release | Help me pick up where I left off with this draft. | [Launch an Episode](skills/launch-an-episode/SKILL.md) |
 | Find a line | Where did we talk about our first customer? | [Find Podcast Quotes](skills/find-podcast-quotes/SKILL.md) |
 | Plan an interview | What did we promise to come back to? | [Prepare a Podcast Interview](skills/prepare-an-interview/SKILL.md) |
 | Improve my notes | Give me two titles and chapters with times. | [Write Episode Details](skills/write-episode-details/SKILL.md) |
 | Choose a clip | Can we cut the first five seconds without losing context? | [Pick and Trim Shorts](skills/pick-and-trim-shorts/SKILL.md) |
 | Get Chloe's picks | What did Chloe recommend for this episode? | [Work With Chloe](skills/work-with-chloe/SKILL.md) |
-| Prepare the launch | Draft a two-week campaign. Keep it in chat. | [Create a Promotion Kit](skills/create-a-promotion-kit/SKILL.md) |
+| Draft promotional copy | Write a newsletter and a note my guest can share. | [Create a Promotion Kit](skills/create-a-promotion-kit/SKILL.md) |
+| Review an episode | What would keep my draft from going live? What would make it better? | [Episode Audit](skills/episode-audit/SKILL.md) |
+| Plan two weeks | Give me 14 days of posts. Keep everything in chat. | [Content Calendar](skills/content-calendar/SKILL.md) |
+| Decide what to record | Pick a follow-up topic and tell me how to test it. | [Podcast Strategy](skills/podcast-strategy/SKILL.md) |
+| Research the archive | How did guests disagree about hiring across our last three episodes? | [Show Archive Research](skills/show-archive-research/SKILL.md) |
 | Release an episode | Schedule this draft for Friday at 9 a.m. Toronto time. | [Publish an Episode](skills/publish-an-episode/SKILL.md) |
-| Share a Short | Plan these two Shorts for Instagram over a week. | [Post Shorts](skills/post-shorts/SKILL.md) |
+| Share a Short | Schedule the first Short for Instagram after the episode goes live. | [Post Shorts](skills/post-shorts/SKILL.md) |
 | Check the calendar | Which posts are still waiting? Did any fail? | [Review the Social Calendar](skills/review-social-calendar/SKILL.md) |
-| Choose a follow-up | What should we record next based on confirmed downloads? | [Review Podcast Performance](skills/review-podcast-performance/SKILL.md) |
+| Check results | How many downloads were confirmed over the past 30 days? | [Review Podcast Performance](skills/review-podcast-performance/SKILL.md) |
 | Refresh my show | Suggest a shorter host bio without saving it. | [Manage Podcast Details](skills/manage-podcast-details/SKILL.md) |
 
 ## Choose Your Access
@@ -72,10 +79,10 @@ A paid PodcastAI plan is required. Choose the access you need when signing in. Y
 
 | Access | What you can do |
 | --- | --- |
-| View Shows and Analytics | Read transcripts, review numbers and draft copy in chat. |
+| View Shows and Analytics | Read transcripts, review numbers and draft copy or a calendar in chat. |
 | Read and Edit | Also save episode details, create drafts and trim Shorts. |
 | Read, Edit and Publish | Also make videos and publish or schedule episodes. |
-| Read, Edit, Publish and Post | Also review social accounts, plan a calendar and post Shorts. |
+| Read, Edit, Publish and Post | Also review connected accounts, schedule batches and post Shorts. |
 
 Connect your social accounts in PodcastAI first. You approve publishing and posting. A proposed schedule waits for your confirmation in PodcastAI. A draft in chat does not replace saved text. Saving a change to a published episode can update the public feed immediately.
 
@@ -100,7 +107,7 @@ When PodcastAI transcribes an episode, it sends the audio to Deepgram, whose spe
 
 - The plugin connects only to PodcastAI, at `https://app.podcastai.com`. It holds no password or key, and runs no code on your computer.
 - PodcastAI receives what your assistant sends to do your work, such as a new title, a transcript search or the words of a post. Posts you approve go to the social accounts you connected.
-- The plugin includes 13 written guides. Each one explains how to use the tools available to your connection.
+- The plugin includes 17 written guides. Each one explains how to use the tools available to your connection.
 
 ## Plugin files
 

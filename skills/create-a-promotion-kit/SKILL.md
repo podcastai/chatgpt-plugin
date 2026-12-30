@@ -1,6 +1,6 @@
 ---
 name: create-a-promotion-kit
-description: "Draft PodcastAI newsletters, guest blurbs, social captions and campaigns in chat. For two sentences, write exactly two statements and stop. Skip the opening question. Use one transcript fact per sentence. Never invent motives, results or timelines. For posting Shorts use Post Shorts."
+description: "Draft PodcastAI newsletters, guest blurbs, social captions and copy in chat. For a day-by-day plan use Content Calendar. For two sentences, write exactly two statements and stop. Skip the opening question. Use one transcript fact per sentence. Never invent motives, results or timelines. For posting Shorts use Post Shorts."
 ---
 
 # Create a Promotion Kit

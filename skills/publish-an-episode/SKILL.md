@@ -1,6 +1,6 @@
 ---
 name: publish-an-episode
-description: "Publish, schedule, reschedule or unpublish a specific PodcastAI episode in its feed. For a readiness check without a release action use Launch an Episode. For social posts use Post Shorts."
+description: "Publish, schedule, reschedule or unpublish a specific PodcastAI episode in its feed. For a readiness check alone use Episode Audit. For social posts use Post Shorts."
 ---
 
 # Publish an Episode

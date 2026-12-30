@@ -1,6 +1,6 @@
 ---
 name: post-shorts
-description: "Post, schedule or cancel PodcastAI Shorts on YouTube, Instagram, LinkedIn or X. For a status check alone use Review the Social Calendar. For draft captions or a calendar in chat use Create a Promotion Kit."
+description: "Post, schedule or cancel specific PodcastAI Shorts on YouTube, Instagram, LinkedIn or X. For status alone use Review the Social Calendar. For a proposed schedule in chat use Content Calendar. For draft captions use Create a Promotion Kit."
 ---
 
 # Post Shorts

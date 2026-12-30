@@ -1,0 +1,12 @@
+interface:
+  display_name: "Podcast Strategy"
+  short_description: "Choose a topic using confirmed downloads"
+  default_prompt: "Use $podcast-strategy to pick my next topic from confirmed downloads and give one test."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

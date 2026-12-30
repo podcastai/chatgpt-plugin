@@ -1,6 +1,6 @@
 ---
 name: review-podcast-performance
-description: "Explain PodcastAI downloads, listeners, top episodes, countries and apps. Compare recent performance and recommend what to record next using the show's evidence. For a guest-specific interview brief use Prepare a Podcast Interview."
+description: "Read PodcastAI analytics, compare confirmed downloads, check reporting windows, listeners, countries or apps, and explain episode rankings. Use Podcast Strategy when the goal is deciding what to record next."
 ---
 
 # Review Podcast Performance
