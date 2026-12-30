@@ -1,10 +1,12 @@
 interface:
   display_name: "Post Shorts"
-  short_description: "Post or schedule Shorts, with your own yes"
+  short_description: "Review one post or plan a schedule across channels"
+  default_prompt: "Use $post-shorts to prepare a two-week Instagram plan for my latest episode. Ask me before scheduling."
+  brand_color: "#6869FF"
 dependencies:
   tools:
     - type: "mcp"
       value: "podcastai"
-      description: "PodcastAI: the user's shows, episodes and Shorts"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
       transport: "streamable_http"
       url: "https://app.podcastai.com/api/v1/mcp"

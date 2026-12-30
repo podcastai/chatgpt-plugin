@@ -1,0 +1,12 @@
+interface:
+  display_name: "Create a Promotion Kit"
+  short_description: "Draft a newsletter, guest copy and social posts"
+  default_prompt: "Use $create-a-promotion-kit to draft a newsletter, guest blurb and three posts for my latest episode. Keep them in chat."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

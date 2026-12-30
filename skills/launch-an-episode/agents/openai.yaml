@@ -1,10 +1,12 @@
 interface:
   display_name: "Launch an Episode"
-  short_description: "From finished audio to published and posted"
+  short_description: "Check a draft and resume a release step by step"
+  default_prompt: "Use $launch-an-episode to check my newest draft and show the next step. Do not change anything."
+  brand_color: "#6869FF"
 dependencies:
   tools:
     - type: "mcp"
       value: "podcastai"
-      description: "PodcastAI: the user's shows, episodes and Shorts"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
       transport: "streamable_http"
       url: "https://app.podcastai.com/api/v1/mcp"

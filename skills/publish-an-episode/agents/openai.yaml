@@ -1,10 +1,12 @@
 interface:
   display_name: "Publish an Episode"
-  short_description: "Publish or schedule, with your own yes"
+  short_description: "Check a release time and confirm the right episode"
+  default_prompt: "Use $publish-an-episode to help schedule my draft for Friday at 9 a.m. Toronto time. Ask for my approval."
+  brand_color: "#6869FF"
 dependencies:
   tools:
     - type: "mcp"
       value: "podcastai"
-      description: "PodcastAI: the user's shows, episodes and Shorts"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
       transport: "streamable_http"
       url: "https://app.podcastai.com/api/v1/mcp"

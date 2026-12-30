@@ -1,10 +1,12 @@
 interface:
   display_name: "Pick and Trim Shorts"
-  short_description: "Choose, trim and make videos of Shorts"
+  short_description: "Compare moments and choose where each Short starts"
+  default_prompt: "Use $pick-and-trim-shorts to pick three Shorts for a first-time listener and explain each opening. Leave the clips unchanged."
+  brand_color: "#6869FF"
 dependencies:
   tools:
     - type: "mcp"
       value: "podcastai"
-      description: "PodcastAI: the user's shows, episodes and Shorts"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
       transport: "streamable_http"
       url: "https://app.podcastai.com/api/v1/mcp"

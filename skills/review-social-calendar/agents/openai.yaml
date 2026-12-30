@@ -1,0 +1,12 @@
+interface:
+  display_name: "Review the Social Calendar"
+  short_description: "See what went out, what failed and what comes next"
+  default_prompt: "Use $review-social-calendar to check which Shorts from my latest episode are scheduled or failed. Change nothing."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

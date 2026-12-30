@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "podcastai",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Turn one podcast episode into weeks of content. Create captioned Shorts, write show notes, publish your podcast, and schedule posts across YouTube, Instagram, LinkedIn, and X, directly from ChatGPT.",
   "author": {
     "name": "Neuroframe, Inc.",
@@ -17,7 +17,14 @@
     "show notes",
     "social scheduling",
     "transcripts",
-    "analytics"
+    "analytics",
+    "podcast production",
+    "episode chapters",
+    "interview prep",
+    "podcast quotes",
+    "guest interviews",
+    "audiograms",
+    "newsletters"
   ],
   "repository": "https://github.com/podcastai/chatgpt-plugin",
   "extensions": {
@@ -25,23 +32,49 @@
       "interface": {
         "displayName": "PodcastAI",
         "shortDescription": "Turn episodes into content",
-        "longDescription": "Turn one podcast episode into weeks of content.\n\nConnect PodcastAI to ChatGPT to prepare, publish and promote your podcast. Ask ChatGPT to find the strongest moments in an interview, create captioned vertical clips, write your show notes and plan your social calendar.\n\nCREATE SHORTS\nFind compelling moments in your conversations, refine where each clip starts and ends, and create captioned vertical videos. Audio-only episodes get audiograms instead.\n\nPUBLISH YOUR PODCAST\nGenerate episode titles, descriptions, chapters and show notes from your transcript. Review the details, then publish immediately or schedule a release.\n\nMANAGE YOUR SOCIAL CALENDAR\nWrite posts for each platform and schedule Shorts across YouTube, Instagram, LinkedIn and X. Plan several weeks of content at once, then see every post and confirm the schedule in PodcastAI.\n\nSEARCH YOUR CONVERSATIONS\nFind exact quotes, revisit something a guest said or locate a specific discussion in an episode's transcript.\n\nUNDERSTAND YOUR AUDIENCE\nExplore downloads, top episodes, listening apps and the countries your listeners are in. Discover which topics deserve a follow-up.\n\nYOU'RE IN CONTROL\n- Choose which workspace ChatGPT can access and what it can do there. ChatGPT can never do more than your own role allows.\n- You give the final yes before an episode is published or a Short is posted.\n- Revoke access at any time in PodcastAI.\n\nFor people who already have a paid PodcastAI plan. To post to social, connect your accounts in PodcastAI and choose Read, Edit, Publish and Post when you sign in.",
+        "longDescription": "Turn one podcast episode into weeks of content. Create captioned Shorts, write show notes, publish your podcast, and schedule posts across YouTube, Instagram, LinkedIn, and X, directly from ChatGPT.\n\nStart with a question about your show. Find the exact moment a guest changed their mind, choose three Shorts for new listeners or check what your draft still needs before release.\n\nTurn a conversation into a newsletter, a guest blurb and posts written for each platform. Keep drafts in chat until you decide what to save. For your next recording, use confirmed downloads and earlier interviews to find a question worth asking.\n\nReview scheduled posts, check what went live and see what needs attention. You approve publishing and posting in PodcastAI.\n\nRequires a paid PodcastAI plan. Choose a workspace and the access you want to give. Your role still applies. Connect your social accounts in PodcastAI before posting.",
         "developerName": "Neuroframe, Inc.",
         "category": "Creativity",
-        "capabilities": [],
+        "capabilities": [
+          "Find quotes with timestamps",
+          "Draft show notes and chapters",
+          "Pick and trim Shorts",
+          "Prepare interviews",
+          "Write newsletters and social posts",
+          "Review podcast performance",
+          "Publish episodes with approval",
+          "Schedule Shorts with approval"
+        ],
         "websiteURL": "https://podcastai.com",
         "supportURL": "https://podcastai.com/docs/help/mcp/troubleshoot",
         "privacyPolicyURL": "https://podcastai.com/privacy",
         "termsOfServiceURL": "https://podcastai.com/terms",
         "defaultPrompt": [
-          "Find three moments in my latest episode that would make great Shorts",
-          "Where did my latest guest say their best line? Give me the exact quote",
-          "Write a stronger title and timestamped chapters for my latest episode"
+          "Pick three Shorts from my latest published episode. Show the opening line, time and reason for each.",
+          "Turn my latest published episode into a newsletter and a guest blurb. Keep both in chat.",
+          "What worked in the last 30 days? Use confirmed downloads to suggest my next episode."
         ],
         "brandColor": "#6869FF",
         "brandColorDark": "#9695FF",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "publication": {
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Publiez vos podcasts et Shorts",
+            "description": "Transformez un épisode de podcast en plusieurs semaines de contenu. Créez des Shorts sous-titrés, rédigez des notes, publiez votre podcast et programmez des publications sur YouTube, Instagram, LinkedIn et X depuis ChatGPT.\n\nRetrouvez les mots exacts de votre invité et le moment où il les a prononcés. Choisissez trois extraits pour de nouveaux auditeurs ou vérifiez ce qui manque avant la sortie de votre épisode.\n\nPréparez une newsletter, un texte pour votre invité et un message adapté à chaque réseau. Gardez vos brouillons dans la conversation. Pour préparer le prochain entretien, appuyez-vous sur les téléchargements confirmés et les questions restées en suspens.\n\nVérifiez les publications prévues et celles qui ont échoué. Vous confirmez la diffusion des épisodes et des Shorts dans PodcastAI.\n\nUn abonnement payant à PodcastAI est nécessaire. Choisissez votre espace de travail et les accès à accorder dans les limites de votre rôle. Connectez vos comptes dans PodcastAI avant de publier sur les réseaux sociaux."
+          },
+          "de-DE": {
+            "subtitle": "Podcasts und Shorts erstellen",
+            "description": "Machen Sie aus einer Podcastfolge Inhalte für mehrere Wochen. Erstellen Sie Shorts mit Untertiteln, schreiben Sie Shownotes, veröffentlichen Sie Ihren Podcast und planen Sie Beiträge für YouTube, Instagram, LinkedIn und X direkt in ChatGPT.\n\nFinden Sie ein genaues Zitat samt Zeitangabe. Wählen Sie drei Ausschnitte für neue Hörer aus oder prüfen Sie, was vor der Veröffentlichung einer Folge noch fehlt.\n\nEntwerfen Sie einen Newsletter, einen Text für Ihren Gast und eigene Beiträge für jede Plattform. Lassen Sie die Entwürfe im Chat, bis Sie sie speichern möchten. Nutzen Sie bestätigte Downloads und frühere Gespräche, um Fragen für die nächste Aufnahme zu finden.\n\nPrüfen Sie, welche Beiträge geplant, veröffentlicht oder fehlgeschlagen sind. Sie bestätigen die Veröffentlichung von Folgen und Shorts in PodcastAI.\n\nSie benötigen einen kostenpflichtigen PodcastAI-Tarif. Wählen Sie Ihren Arbeitsbereich und die Zugriffsrechte im Rahmen Ihrer Rolle. Verbinden Sie vor dem Posten Ihre Konten in PodcastAI."
+          },
+          "es-ES": {
+            "subtitle": "Publica tu pódcast y Shorts",
+            "description": "Convierte un episodio de tu pódcast en contenido para varias semanas. Crea Shorts con subtítulos, redacta notas, publica tu pódcast y programa publicaciones en YouTube, Instagram, LinkedIn y X desde ChatGPT.\n\nLocaliza las palabras exactas de tu invitado y el momento en que las dijo. Elige tres fragmentos para atraer a nuevos oyentes o comprueba qué le falta a tu borrador antes de publicarlo.\n\nPrepara un boletín, un texto para tu invitado y contenido específico para cada red. Conserva los borradores en el chat hasta que decidas guardarlos. Usa las descargas confirmadas y las entrevistas anteriores para preparar las preguntas de tu próxima grabación.\n\nRevisa qué publicaciones están programadas, cuáles se han publicado y cuáles han fallado. Tú confirmas la publicación de los episodios y los Shorts en PodcastAI.\n\nSe necesita un plan de pago de PodcastAI. Elige un espacio de trabajo y los permisos que quieras conceder dentro de los límites de tu rol. Conecta tus cuentas en PodcastAI antes de publicar en redes sociales."
+          }
+        }
       }
     }
   }

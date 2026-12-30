@@ -1,0 +1,12 @@
+interface:
+  display_name: "Manage Podcast Details"
+  short_description: "Review show details, host bios, covers and edits"
+  default_prompt: "Use $manage-podcast-details to check the public details of my show and suggest one improvement without saving anything."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

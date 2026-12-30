@@ -1,10 +1,12 @@
 interface:
   display_name: "Review Podcast Performance"
-  short_description: "What is working and what to record next"
+  short_description: "Turn audience numbers into a next episode idea"
+  default_prompt: "Use $review-podcast-performance to compare my top episodes over 30 days and suggest one follow-up backed by the numbers."
+  brand_color: "#6869FF"
 dependencies:
   tools:
     - type: "mcp"
       value: "podcastai"
-      description: "PodcastAI: the user's shows, episodes and Shorts"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
       transport: "streamable_http"
       url: "https://app.podcastai.com/api/v1/mcp"

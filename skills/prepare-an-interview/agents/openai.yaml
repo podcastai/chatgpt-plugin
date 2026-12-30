@@ -1,0 +1,12 @@
+interface:
+  display_name: "Prepare a Podcast Interview"
+  short_description: "Build fresh questions from past conversations"
+  default_prompt: "Use $prepare-an-interview to prepare five follow-up questions from my last interview and cite the original moments."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

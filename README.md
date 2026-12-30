@@ -1,59 +1,92 @@
 # PodcastAI for ChatGPT
 
-**Turn one podcast episode into weeks of content.**
+**Turn one podcast episode into weeks of content.** Create captioned Shorts, write show notes, publish your podcast, and schedule posts across YouTube, Instagram, LinkedIn, and X, directly from ChatGPT.
 
-Connect PodcastAI to ChatGPT to prepare, publish and promote your podcast. Ask your assistant to find the strongest moments in an interview, create captioned vertical clips, write your show notes and plan your social calendar.
+[Connect PodcastAI](https://podcastai.com/docs/help/mcp/chatgpt) · [Explore PodcastAI MCP](https://podcastai.com/mcp) · [Get help](https://podcastai.com/docs/help/mcp/troubleshoot)
 
-## See what's possible
+This repository contains the ChatGPT plugin package. The version available in ChatGPT may differ from this source.
 
-> "Get my latest episode ready for Monday. Write the show notes, make Shorts from the best moments and plan two weeks of posts for YouTube and Instagram."
+## Try It With One Episode
 
-Your assistant walks you through the entire release. You decide what gets published and when.
+Start with **View Shows and Analytics**. Pick the workspace that owns your show, then try one of these requests. Each works without saving or publishing anything.
 
-## What you can do
+> Find the moment my guest changed their mind. Give me the exact words, the speaker and the timestamp. What question led to it?
 
-### Create Shorts
+> Pick three Shorts from my latest published episode. Give me a surprising claim, a useful tip and a story. Which would you lead with?
 
-Find compelling moments in your conversations, refine where each clip starts and ends, and create captioned vertical videos. Audio-only episodes get audiograms instead.
+> Write a newsletter and a short note my guest can share. Keep both in chat. Leave out anything that wasn't in the conversation.
 
-### Publish your podcast
+Continue with the same episode. Try “Use the second moment. Give me a LinkedIn post for hosts and an Instagram caption for first-time listeners.” Or ask “What did we leave unanswered? Give me five questions for a follow-up interview.”
 
-Generate episode titles, descriptions, chapters and show notes from your transcript. Review the details, then publish immediately or schedule a release.
+<details>
+<summary>Français</summary>
 
-### Manage your social calendar
+- Retrouve le moment où mon invité a changé d’avis. Donne-moi la citation exacte, le nom de la personne et le minutage.
+- Choisis trois Shorts dans mon dernier épisode publié. Lequel recommandes-tu à quelqu’un qui découvre le podcast ?
+- Prépare une newsletter et un texte que mon invité pourra partager. Garde les deux dans cette conversation.
+- D’après les téléchargements confirmés des 30 derniers jours, quel sujet mérite une suite ?
 
-Write posts for each platform and schedule Shorts across YouTube, Instagram, LinkedIn and X. Review individual posts, or plan several weeks of content at once.
+</details>
 
-### Search your conversations
+<details>
+<summary>Deutsch</summary>
 
-Find exact quotes, revisit something a guest said or locate a specific discussion in an episode's transcript.
+- Wann hat mein Gast seine Meinung geändert? Gib mir das genaue Zitat mit Namen und Zeitangabe.
+- Wähle drei Shorts aus meiner letzten veröffentlichten Folge. Welchen würdest du neuen Hörern zuerst zeigen?
+- Entwirf einen Newsletter und einen kurzen Text für meinen Gast zum Teilen. Lass beides im Chat.
+- Welches Thema verdient eine Fortsetzung? Nutze die bestätigten Downloads der letzten 30 Tage.
 
-### Understand your audience
+</details>
 
-Explore downloads, top episodes, listening apps and the countries your listeners are in. Discover which topics deserve a follow-up.
+<details>
+<summary>Español</summary>
 
-## Try asking
+- Busca el momento en que mi invitado cambió de opinión. Dame la cita exacta, quién la dijo y en qué minuto.
+- Elige tres Shorts de mi último episodio publicado. ¿Cuál le enseñarías primero a alguien que acaba de descubrir el pódcast?
+- Prepara un boletín y un texto breve que mi invitado pueda compartir. Deja los dos en el chat.
+- Según las descargas confirmadas de los últimos 30 días, ¿qué tema merece una segunda parte?
 
-- "Find three moments from my latest interview that would make great Shorts."
-- "Where did my latest guest explain how they landed their first customer? Give me the exact quote."
-- "Write a stronger episode title and create timestamped chapters."
-- "Schedule these Shorts across YouTube and Instagram over the next two weeks."
-- "Which episodes performed best in the last 30 days, and what should I record next?"
+</details>
 
-## You're in control
+## Pick a Task
 
-- Choose which workspace your assistant can access and what it can do there. Your assistant can never do more than your own role allows.
-- Review each episode or post before it goes live. Confirm multi-post schedules in PodcastAI.
-- Revoke access at any time.
+| I want to… | Try asking | Guide |
+| --- | --- | --- |
+| See my workspace | Which shows can you see? | [Get Started](skills/get-started/SKILL.md) |
+| Check a draft | What still needs attention before Friday? | [Launch an Episode](skills/launch-an-episode/SKILL.md) |
+| Find a line | Where did we talk about our first customer? | [Find Podcast Quotes](skills/find-podcast-quotes/SKILL.md) |
+| Plan an interview | What did we promise to come back to? | [Prepare a Podcast Interview](skills/prepare-an-interview/SKILL.md) |
+| Improve my notes | Give me two titles and chapters with times. | [Write Episode Details](skills/write-episode-details/SKILL.md) |
+| Choose a clip | Can we cut the first five seconds without losing context? | [Pick and Trim Shorts](skills/pick-and-trim-shorts/SKILL.md) |
+| Get Chloe's picks | What did Chloe recommend for this episode? | [Work With Chloe](skills/work-with-chloe/SKILL.md) |
+| Prepare the launch | Draft a two-week campaign. Keep it in chat. | [Create a Promotion Kit](skills/create-a-promotion-kit/SKILL.md) |
+| Release an episode | Schedule this draft for Friday at 9 a.m. Toronto time. | [Publish an Episode](skills/publish-an-episode/SKILL.md) |
+| Share a Short | Plan these two Shorts for Instagram over a week. | [Post Shorts](skills/post-shorts/SKILL.md) |
+| Check the calendar | Which posts are still waiting? Did any fail? | [Review the Social Calendar](skills/review-social-calendar/SKILL.md) |
+| Choose a follow-up | What should we record next based on confirmed downloads? | [Review Podcast Performance](skills/review-podcast-performance/SKILL.md) |
+| Refresh my show | Suggest a shorter host bio without saving it. | [Manage Podcast Details](skills/manage-podcast-details/SKILL.md) |
 
-## Get started
+## Choose Your Access
 
-1. [Connect ChatGPT to PodcastAI](https://podcastai.com/docs/help/mcp/chatgpt).
-2. Sign in and choose the workspace you want to use.
-3. Choose **View Shows and Analytics** to start with read-only access.
-4. Ask ChatGPT “Which shows do I have?”
+A paid PodcastAI plan is required. Choose the access you need when signing in. Your workspace role and show permissions still apply.
 
-Requires a paid PodcastAI subscription. To post to social, connect your accounts in PodcastAI and choose **Read, Edit, Publish and Post** when you sign in.
+| Access | What you can do |
+| --- | --- |
+| View Shows and Analytics | Read transcripts, review numbers and draft copy in chat. |
+| Read and Edit | Also save episode details, create drafts and trim Shorts. |
+| Read, Edit and Publish | Also make videos and publish or schedule episodes. |
+| Read, Edit, Publish and Post | Also review social accounts, plan a calendar and post Shorts. |
+
+Connect your social accounts in PodcastAI first. You approve publishing and posting. A proposed schedule waits for your confirmation in PodcastAI. A draft in chat does not replace saved text. Saving a change to a published episode can update the public feed immediately.
+
+Some requests use your PodcastAI allowance, including finding new clips, asking Chloe to choose Shorts and rendering videos. You can check access or disconnect in PodcastAI. Disconnecting does not cancel scheduled posts.
+
+## If Something Looks Wrong
+
+- **Missing show?** Ask which workspace is connected. Check that you have access to the show there.
+- **No transcript?** Ask whether the episode is still processing.
+- **Unsure whether a post went out?** Ask for its status and account before trying again.
+- **No preview?** Ask for the details in chat. If PodcastAI gives you a review link, open it yourself.
 
 ## Which AI services process your requests?
 
@@ -67,7 +100,7 @@ When PodcastAI transcribes an episode, it sends the audio to Deepgram, whose spe
 
 - The plugin connects only to PodcastAI, at `https://app.podcastai.com`. It holds no password or key, and runs no code on your computer.
 - PodcastAI receives what your assistant sends to do your work, such as a new title, a transcript search or the words of a post. Posts you approve go to the social accounts you connected.
-- The rest of the plugin is six written guides for your assistant: Launch an Episode, Write Episode Details, Pick and Trim Shorts, Post Shorts, Publish an Episode and Review Podcast Performance.
+- The plugin includes 13 written guides. Each one explains how to use the tools available to your connection.
 
 ## Plugin files
 
@@ -75,7 +108,7 @@ The ChatGPT interface is defined in `plugin.json`. The `mcp.json` file describes
 
 ## Help
 
-- [Connect to PodcastAI](https://podcastai.com/docs/help/mcp/connect)
+- [Connect to PodcastAI](https://podcastai.com/docs/help/mcp/chatgpt)
 - [Help Center](https://podcastai.com/docs/help) or help@podcastai.com
 - [Privacy Policy](https://podcastai.com/privacy) and [Terms of Service](https://podcastai.com/terms)
 

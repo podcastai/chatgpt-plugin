@@ -1,0 +1,12 @@
+interface:
+  display_name: "Find Podcast Quotes"
+  short_description: "Check exact words, speakers and timestamps"
+  default_prompt: "Use $find-podcast-quotes to find three quotable lines in my latest published episode with speakers and timestamps."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"
