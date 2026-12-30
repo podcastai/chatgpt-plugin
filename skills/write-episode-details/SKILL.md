@@ -9,7 +9,7 @@ Use the user's language for the conversation and the episode's language for the 
 
 ## Write in the Show's Voice
 
-Check the premise of each option separately against the requested source. If the user specifies a transcript only, set aside earlier drafts, episode metadata and outside knowledge. A thing nobody has seen may never have existed. Calling it lost or missing assumes it existed. Keep the open question (“Did it exist?”) or lead with a confirmed detail. Even a question like “Where did it go?” assumes too much. Apply the same check to chapter headings and descriptions.
+Check the premise of each option separately against the requested source. If the user specifies a transcript only, set aside earlier drafts, episode metadata and outside knowledge. Keep precise nouns intact. A list of sources is different from the sources themselves. For an object whose existence is uncertain, use the speaker's exact question or omit the object. Even “unseen” or “missing” can imply it existed. A question mark alone cannot fix an assumption. Apply the same check to chapter headings and descriptions.
 
 1. Resolve the show and episode with `list_shows` and `list_episodes` as needed. “Latest” means the newest published episode. For a draft use its handle. Read `get_episode` to see what is already there. Keep the person's wording and use prior titles for style, never for facts.
 2. For whole-episode work read all parts of `get_episode_transcript`. If any are missing, identify the gap. A targeted edit can use the relevant passages. With no transcript, limit edits to material the user actually provided or checked. Never invent speakers, numbers or timestamps.

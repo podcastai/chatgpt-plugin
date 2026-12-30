@@ -1,6 +1,6 @@
 ---
 name: create-a-promotion-kit
-description: "Draft PodcastAI newsletters, guest blurbs, social captions and multi-day campaigns in chat. Use a specific transcript line for each hook. If only an action is given, state it directly and omit how or why. For scheduling or posting Shorts use Post Shorts."
+description: "Draft PodcastAI newsletters, guest blurbs, social captions and campaigns in chat. For a short newsletter reuse a transcript question and its actual answer. Base the blurb on one direct statement. Never add a reason, result or timeline. For posting Shorts use Post Shorts."
 ---
 
 # Create a Promotion Kit
@@ -10,7 +10,7 @@ Draft only in chat. Never save, upload, contact anyone, start paid work, make a 
 ## Write From Evidence
 
 1. Pick one line per angle from the source the user specified. Disregard earlier drafts and episode metadata when the user limits you to a transcript. Retain who did what, including negatives and uncertainty. A promise tells you only what was promised.
-2. For a short newsletter, open with a question actually asked or a specific moment. Follow with the guest's answer in plain words. For the guest blurb, state a supported detail directly. Avoid teaser lists. For example, “We offered a tour” supports “The team offered a tour.” It gives no reason for the offer, details of the tour or evidence that anyone went.
+2. For a two-sentence newsletter from a short transcript, reuse one actual question and its immediate answer, preserving the key words. If there is no such pair, use two explicit statements. For a one-line guest blurb, paraphrase one guest line in the third person. Keep it independent of the newsletter. Do not join unrelated remarks into a timeline, explanation or contrast.
 3. Before returning each piece, match every implied answer to a passage. If the source gives only the event, remove every “why,” “how,” “reason behind” or similar promise of an explanation. Replace it with the event itself. Keep unresolved questions open.
 
 ## Build From the Recording
