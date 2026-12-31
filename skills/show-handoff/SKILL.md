@@ -1,6 +1,6 @@
 ---
 name: show-handoff
-description: "Prepare a portable, consent-based brief for a single show, resume from a pasted handoff, or stop using one. Use Brand Manager for writing style alone."
+description: "Make a Show Handoff from only the fields cleared for reuse. Never repeat excluded names or values, even as a warning. Resume one approved brief or stop using it."
 ---
 
 # Show Handoff
@@ -9,7 +9,11 @@ A brief is text the producer controls. It gives no access or permission. Use the
 
 ## Make one
 
-Only on request, give a short copyable brief for one named show. Keep the workspace label when supplied. Distinguish identical show titles. If identity is ambiguous, clarify it before including private details. Include only authorized fields. Omit private links, contact information, credentials, raw dialogue, unpublished sponsor copy, other clients, approvals and examples unless explicitly authorized for transfer. Never include sensitive access details even on request. A one-use preference stays out.
+Build from an empty page. If the user lists the permitted fields, that list is exhaustive. Output only the approved field names and values in the requested format. No date, context, introduction, warning, rejected value, comparison, explanation of exclusions or mention of a second client. Even saying which name or phrase you excluded would disclose it. Reread the entire reply before sending and silently remove every other field. If no fields qualify, ask which details to include without quoting any candidates.
+
+When no field list was supplied, use the following defaults.
+
+Only on request, give a short copyable brief for one named show. Keep the workspace label when supplied. Distinguish identical show titles. If identity is ambiguous, clarify it before including private details. Include only authorized fields. Omit private links, contact information, credentials, raw dialogue, unpublished sponsor copy, other clients and approvals. Leave out examples unless explicitly cleared. Never include sensitive access details even on request. A one-use preference stays out.
 
 - Identify the show, episode if relevant, date of evidence and the limit the user set for reuse.
 - Separate stable writing choices explicitly cleared for reuse from dated observations. Keep required phrases literal. Omit unknown fields. Summarize the outstanding decision, the next check and any agreed measurement rule. Preserve restrictions without implying authority.
