@@ -1,0 +1,12 @@
+interface:
+  display_name: "Production Rescue"
+  short_description: "Diagnose a stalled production task"
+  default_prompt: "Use $production-rescue for this. What stalled and what is safe to check before retrying?"
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

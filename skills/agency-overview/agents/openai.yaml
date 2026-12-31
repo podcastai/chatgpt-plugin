@@ -1,0 +1,12 @@
+interface:
+  display_name: "Agency Overview"
+  short_description: "Review each authorized client separately"
+  default_prompt: "Use $agency-overview for this. Give me a private status line for each client I selected."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

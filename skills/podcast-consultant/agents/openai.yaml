@@ -1,0 +1,12 @@
+interface:
+  display_name: "Podcast Consultant"
+  short_description: "Choose between production investments"
+  default_prompt: "Use $podcast-consultant for this. Should I invest in interviews or improve my existing format?"
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

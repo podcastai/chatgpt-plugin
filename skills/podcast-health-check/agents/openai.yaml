@@ -1,0 +1,12 @@
+interface:
+  display_name: "Podcast Health Check"
+  short_description: "Find the first release blocker"
+  default_prompt: "Use $podcast-health-check for this. What needs my attention this morning?"
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

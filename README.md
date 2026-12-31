@@ -55,6 +55,18 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 
 | I want to… | Try asking | Guide |
 | --- | --- | --- |
+| Find the first release blocker | What needs my attention this morning? | [Podcast Health Check](skills/podcast-health-check/SKILL.md) |
+| Make a two-week promotion kit | Turn this transcript into 14 days of copy and a clip shortlist. | [Content Engine](skills/content-engine/SKILL.md) |
+| Choose an older episode to revisit | Find an older episode worth bringing back and explain why. | [Back Catalog Revival](skills/back-catalog-revival/SKILL.md) |
+| Compare an episode with its peers | How did this episode perform at seven days? | [Episode Scorecard](skills/episode-scorecard/SKILL.md) |
+| Design a measurable audience test | Plan one four-week audience experiment with a stop rule. | [Audience Growth Planner](skills/audience-growth-planner/SKILL.md) |
+| Review private writing preferences | Build a writing brief from my approved examples only. | [Brand Manager](skills/brand-manager/SKILL.md) |
+| Track sponsor promises and evidence | Check what we promised the sponsor and what is still missing. | [Sponsor Campaign Manager](skills/sponsor-campaign-manager/SKILL.md) |
+| Prepare a guest approval request | Draft a thank-you and request approval for the exact quote. | [Guest Follow-Up](skills/guest-follow-up/SKILL.md) |
+| Review each authorized client separately | Give me a private status line for each client I selected. | [Agency Overview](skills/agency-overview/SKILL.md) |
+| Write a client-safe monthly update | Prepare a single-client update with wins, gaps and a decision. | [Monthly Client Report](skills/monthly-client-report/SKILL.md) |
+| Choose between production investments | Should I invest in interviews or improve my existing format? | [Podcast Consultant](skills/podcast-consultant/SKILL.md) |
+| Diagnose a stalled production task | What stalled and what is safe to check before retrying? | [Production Rescue](skills/production-rescue/SKILL.md) |
 | Switch shows without mixing client work | Switch to Field Signal and show me the latest draft. | [Switch Clients](skills/client-switch/SKILL.md) |
 | Choose the next production decision | Give me one decision, the risks and a ten-minute next step. | [Executive Producer](skills/executive-producer/SKILL.md) |
 | Compare episode copy and chapters | Show me three title options and a before-and-after edit. | [Episode Edit](skills/episode-edit/SKILL.md) |
@@ -128,7 +140,7 @@ When PodcastAI transcribes an episode, it sends the audio to Deepgram, whose spe
 
 - The plugin connects only to PodcastAI, at `https://app.podcastai.com`. It holds no password or key, and runs no code on your computer.
 - PodcastAI receives what your assistant sends to do your work, such as a new title, a transcript search or the words of a post. Posts you approve go to the social accounts you connected.
-- The plugin includes 38 written guides. Each one explains how to use the tools available to your connection.
+- The plugin includes 50 written guides. Each one explains how to use the tools available to your connection.
 
 ## Plugin files
 

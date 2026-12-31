@@ -1,0 +1,12 @@
+interface:
+  display_name: "Monthly Client Report"
+  short_description: "Write a client-safe monthly update"
+  default_prompt: "Use $monthly-client-report for this. Prepare a single-client update with wins, gaps and a decision."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"
