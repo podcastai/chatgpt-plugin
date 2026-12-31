@@ -8,7 +8,11 @@ This repository contains the ChatGPT plugin package. The version available in Ch
 
 ## Run My Podcast
 
-> Run my podcast. What needs my attention first? Draft the next thing I need. Keep it here.
+> Run my podcast this week. Flag anything blocking release. Draft the episode, Shorts, newsletter and social posts. Show the timing, budget and decisions. Keep it here.
+
+Start with one episode or paste a timestamped excerpt. The weekly review ties the copy to the source and separates a draft from permission to send it. If the release time is missing, day zero means the eventual release day. Bring a result from the last experiment to guide your next opening.
+
+When the episode card offers **Run My Week**, use **Compare Cuts** to audition a Short and **Approval Queue** to select drafts for a review copy. Playback requires a compatible clip. **Show Memory** prepares a plain text file for the same show with only the fields you select. Keep it private. The import window is seven days. Clear the current view and delete saved copies separately. Card availability depends on the connected service and host. The guides also work in text.
 
 If a post is due before your episode, you can check whether it was meant to be a teaser and draft a note to the producer. A recommendation leaves your existing schedule alone.
 

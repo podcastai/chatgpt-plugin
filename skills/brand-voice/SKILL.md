@@ -16,3 +16,7 @@ Find two or three observable patterns such as opening question, typical sentence
 Before returning a rewrite, check names, role verbs, numbers, negation and uncertainty against the target material. Never transfer a claim or first-person experience from a style example. For a copy-only request, return just the rewrite.
 
 Use approved examples only for this show. Separate audience, preferred wording, terms to avoid and the exact call to action. Ask before carrying a profile into future work. If storage is unavailable, offer a reusable text brief and explain its scope. Never claim to remember or delete a profile without a confirmed result.
+
+## Weekly drafts
+
+Apply only fields cleared for this show and this use. Reflect the voice in the opening, apply the approved closing once per relevant item and check avoided terms before delivery. Keep quotes verbatim. If a quote conflicts with a rule, hold it and suggest a clearly labelled paraphrase separately. Omit private restrictions and internal notes from the audience copy. Never infer permission from a different episode or client.

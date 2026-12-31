@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "podcastai",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Turn one podcast episode into weeks of content. Create captioned Shorts, write show notes, publish your podcast, and schedule posts across YouTube, Instagram, LinkedIn, and X, directly from ChatGPT.",
   "author": {
     "name": "Neuroframe, Inc.",
@@ -71,7 +71,7 @@
         "privacyPolicyURL": "https://podcastai.com/privacy",
         "termsOfServiceURL": "https://podcastai.com/terms",
         "defaultPrompt": [
-          "Run my podcast. What should I do first? Draft the next thing I need and keep it here.",
+          "Run my podcast this week. Find blockers, draft the campaign and show what needs my approval. Keep it here.",
           "Turn my transcript into two weeks of drafts. Show the exact words and times behind each cut.",
           "Did our last experiment work? Compare like for like, then tell me what to try next."
         ],
