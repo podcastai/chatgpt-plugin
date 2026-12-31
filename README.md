@@ -12,9 +12,13 @@ This repository contains the ChatGPT plugin package. The version available in Ch
 
 If a post is due before your episode, you can check whether it was meant to be a teaser and draft a note to the producer. A recommendation leaves your existing schedule alone.
 
-To pick up later, ask for a short brief with just the details you want to reuse. Review it before pasting it into a new chat. Name the show and say how to use it. A brief carries no approvals or account access.
+For client work, start a fresh chat for each show. Share only the details you want to reuse. ChatGPT can repeat anything in the conversation, even when asked to leave it out. Check the brief before sharing it. A brief carries no approvals or account access.
 
-> Did the new opening work? Use our original target and compare confirmed downloads for the first seven days. If we need more results, tell me which ones.
+> Use Show Handoff once for Field Signal at River Studio. Write a two-sentence teaser using only this excerpt at 02:11–02:15, “The water touched the third rung.” Keep the exact quote and timestamp. Use a calm voice and end with “Read the log.”
+
+For a follow-up, set your goal before trying the change. Give each episode a unique label. If reports disagree, leave that episode out until you can verify the number.
+
+> Use Experiment Review. Did the new opening work? Compare confirmed first-week downloads against our original target. Show the eligible episode labels and counts after removing duplicates and conflicts. What should we check next?
 
 ## Try It With One Episode
 
