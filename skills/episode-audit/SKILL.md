@@ -5,6 +5,8 @@ description: "Review a PodcastAI episode before release or improve a published o
 
 # Episode Audit
 
+Take a final timestamp explicitly labeled as the end of a supplied excerpt as its exclusive limit. Do not infer runtime from an invalid chapter. When the only end marker is at 0:20, a 0:25 marker exceeds the supplied material by five seconds. Keep only the first valid occurrence of a repeated time. Distinguish excerpt length from unverified episode duration.
+
 Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
 
 With a card, say what it shows. Invite the listener to choose the relevant control. Never claim a panel is already open or that you saw, heard or checked media based on a status result alone.
