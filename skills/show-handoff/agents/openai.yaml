@@ -1,0 +1,12 @@
+interface:
+  display_name: "Show Handoff"
+  short_description: "Carry selected notes to a fresh chat"
+  default_prompt: "Use $show-handoff to prepare a brief for this show. Include only what I cleared for reuse. Keep it in chat."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

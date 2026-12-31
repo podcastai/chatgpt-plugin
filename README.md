@@ -6,6 +6,16 @@
 
 This repository contains the ChatGPT plugin package. The version available in ChatGPT may differ from this source.
 
+## Run My Podcast
+
+> Run my podcast. What needs my attention first? Draft the next thing I need. Keep it here.
+
+If a post is due before your episode, you can check whether it was meant to be a teaser and draft a note to the producer. A recommendation leaves your existing schedule alone.
+
+To pick up later, ask for a short brief with just the details you want to reuse. Review it before pasting it into a new chat. Name the show and say how to use it. A brief carries no approvals or account access.
+
+> Did the new opening work? Use our original target and compare confirmed downloads for the first seven days. If we need more results, tell me which ones.
+
 ## Try It With One Episode
 
 Start with **View Shows and Analytics**. Pick the workspace that owns your show, then try one of these requests. Each works without saving or publishing anything.
@@ -55,6 +65,8 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 
 | I want to… | Try asking | Guide |
 | --- | --- | --- |
+| Resume in a new chat | Give me a brief with only the preferences I cleared for reuse. | [Show Handoff](skills/show-handoff/SKILL.md) |
+| Check whether a change worked | Which results count toward our target? What should we do next? | [Experiment Review](skills/experiment-review/SKILL.md) |
 | Find the first release blocker | What needs my attention this morning? | [Podcast Health Check](skills/podcast-health-check/SKILL.md) |
 | Make a two-week promotion kit | Turn this transcript into 14 days of copy and a clip shortlist. | [Content Engine](skills/content-engine/SKILL.md) |
 | Choose an older episode to revisit | Find an older episode worth bringing back and explain why. | [Back Catalog Revival](skills/back-catalog-revival/SKILL.md) |
@@ -140,7 +152,7 @@ When PodcastAI transcribes an episode, it sends the audio to Deepgram, whose spe
 
 - The plugin connects only to PodcastAI, at `https://app.podcastai.com`. It holds no password or key, and runs no code on your computer.
 - PodcastAI receives what your assistant sends to do your work, such as a new title, a transcript search or the words of a post. Posts you approve go to the social accounts you connected.
-- The plugin includes 50 written guides. Each one explains how to use the tools available to your connection.
+- The plugin includes 52 written guides. Each one explains how to use the tools available to your connection.
 
 ## Plugin files
 

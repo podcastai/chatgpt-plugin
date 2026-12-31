@@ -1,7 +1,7 @@
 interface:
   display_name: "Executive Producer"
-  short_description: "Choose the next production decision"
-  default_prompt: "Use $executive-producer for this. Give me one decision, the risks and a ten-minute next step."
+  short_description: "Get one decision and a usable draft"
+  default_prompt: "Use $executive-producer to run my podcast. Pick the first decision, explain why and draft what I need. Keep it in chat."
   brand_color: "#6869FF"
 dependencies:
   tools:
