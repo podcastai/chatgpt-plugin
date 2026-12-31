@@ -1,9 +1,11 @@
 ---
 name: get-started
-description: "Check which PodcastAI workspace or shows are available, resolve a missing connection or help someone choose a first task. For a specific episode or question, do that work directly. Skip setup for general writing and unrelated requests."
+description: "Check which PodcastAI workspace or shows are available, resolve a missing connection or help someone choose a first task. For a specific episode or question, do that work directly. Skip setup for general writing and unrelated requests. For a morning briefing use Morning Briefing."
 ---
 
 # Get Started With PodcastAI
+
+Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
 
 Start with a useful result in the user's language. Keep setup read-only. If the user already gave you a job, keep it through sign-in and use that job as the starting point.
 

@@ -1,9 +1,15 @@
 ---
 name: content-calendar
-description: "Draft a multi-day PodcastAI content calendar, launch week, rollout or two weeks of promotion in chat. Use for what to share and when. For existing schedules use Review the Social Calendar. For actually scheduling Shorts use Post Shorts. Use only the requested language for every heading, entry and closing line. In a compact list, omit the closing disclaimer. For a month of promotion plan 30 days unless the user names a specific calendar month."
+description: "Keep notes-only work on the same source through follow-ups. Count explicit reviews only. Draft a multi-day PodcastAI content calendar, launch week, rollout or two weeks of promotion in chat. Use for what to share and when. For existing schedules use Review the Social Calendar. For actually scheduling Shorts use Post Shorts. Use only the requested language for every heading, entry and closing line. In a compact list, omit the closing disclaimer. For a month of promotion plan 30 days unless the user names a specific calendar month."
 ---
 
 # Content Calendar
+
+Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
+
+Keep the source fixed across follow-ups. If the user requests supplied material only, stay in that mode until they explicitly change the source. Do not look up a matching or default show. A new language, guide, date or channel keeps the original episode. Never import facts from a different episode or a sample that happens to share dates, subject or reservations. If evidence is absent, keep the fact unknown. Use the newest requested output language throughout, including headings. Keep exact quotations and approved wording in their original language unless asked to translate them.
+
+Track reviews only from the user's explicit words for this episode and version. All pieces begin as unreviewed drafts. “Keep”, “unchanged”, “looks good” and silence do not mark an item reviewed. Editing any part of a piece removes its review. Excluded pieces do not count. Never infer review from a previous assistant summary or a click that is invisible in chat. If asked about preserved reviews, list only the explicitly reviewed items and their count. Keep unchanged drafts separate.
 
 Follow the language requested for the calendar even after a switch of language. Leave names and direct quotations intact. Label the plan as a draft once in the heading. For a list or table, end on the last requested day and check that every label uses the requested language.
 

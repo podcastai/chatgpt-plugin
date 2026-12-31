@@ -1,0 +1,12 @@
+interface:
+  display_name: Production Plan
+  short_description: Prepare a handoff for the right PodcastAI tool
+  default_prompt: Use $production-plan to turn this idea into an ordered production plan and show which steps need me in PodcastAI.
+  brand_color: '#6869FF'
+dependencies:
+  tools:
+  - type: mcp
+    value: podcastai
+    description: PodcastAI shows, episodes and Shorts in the connected workspace
+    transport: streamable_http
+    url: https://app.podcastai.com/api/v1/mcp

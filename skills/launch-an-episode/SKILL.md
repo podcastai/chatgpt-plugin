@@ -1,9 +1,11 @@
 ---
 name: launch-an-episode
-description: "Create a PodcastAI draft from finished media or coordinate a multi-step episode workflow. Use for getting the most out of a new recording, preparing a launch or resuming interrupted work. For a quality check alone use Episode Audit. For editorial style use Brand Voice. Preserve any embargo and excluded channels throughout the launch. Distinguish a copyright hold from a permission problem. For ambiguous rights, ask which kind."
+description: "Create a PodcastAI draft from finished media or coordinate a multi-step episode workflow. Use for getting the most out of a new recording, preparing a launch or resuming interrupted work. For a quality check alone use Episode Audit. For editorial style use Brand Voice. Preserve any embargo and excluded channels throughout the launch. Distinguish a copyright hold from a permission problem. For ambiguous rights, ask which kind. For a production plan across Studio, MagicPod or Brand use Production Plan. For a full campaign use Campaign Review."
 ---
 
 # Launch an Episode
+
+Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
 
 A rights issue can mean a copyright hold or missing access, including the French phrase “blocage de droits”. If unclear, ask which one the person sees. For a copyright hold, pause release until the rights issue is resolved. For access, check the workspace and permission with the owner. An admin role cannot clear copyright.
 

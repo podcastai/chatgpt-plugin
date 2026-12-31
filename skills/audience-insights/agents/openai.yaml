@@ -1,0 +1,12 @@
+interface:
+  display_name: Audience Insights
+  short_description: Compare episodes and plan a growth test
+  default_prompt: Use $audience-insights to compare my episodes with a fair benchmark and propose one measurable follow-up.
+  brand_color: '#6869FF'
+dependencies:
+  tools:
+  - type: mcp
+    value: podcastai
+    description: PodcastAI shows, episodes and Shorts in the connected workspace
+    transport: streamable_http
+    url: https://app.podcastai.com/api/v1/mcp

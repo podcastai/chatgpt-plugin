@@ -1,0 +1,12 @@
+interface:
+  display_name: "Compare Shorts"
+  short_description: "Choose between competing Shorts"
+  default_prompt: "Use $compare-shorts for this. Compare two clips and give me the strongest opening line."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

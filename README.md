@@ -55,6 +55,16 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 
 | I want to… | Try asking | Guide |
 | --- | --- | --- |
+| Switch shows without mixing client work | Switch to Field Signal and show me the latest draft. | [Switch Clients](skills/client-switch/SKILL.md) |
+| Choose the next production decision | Give me one decision, the risks and a ten-minute next step. | [Executive Producer](skills/executive-producer/SKILL.md) |
+| Compare episode copy and chapters | Show me three title options and a before-and-after edit. | [Episode Edit](skills/episode-edit/SKILL.md) |
+| Catch release and distribution gaps | Check this release for blockers and unverified destinations. | [Distribution Check](skills/distribution-check/SKILL.md) |
+| Prepare a guest approval packet | Write a guest note, two share options and a quote check. | [Guest Kit](skills/guest-kit/SKILL.md) |
+| Choose between competing Shorts | Compare two clips and give me the strongest opening line. | [Compare Shorts](skills/compare-shorts/SKILL.md) |
+| Find duplicate posts and timing conflicts | Check for collisions, repeated hooks and missing approvals. | [Campaign Check](skills/campaign-check/SKILL.md) |
+| Compare results at the same release age | Compare guest and solo episodes at seven days. | [Compare Episode Groups](skills/compare-cohorts/SKILL.md) |
+| Prepare a monthly client report | Draft a one-page client report for the last complete month. | [Monthly Show Report](skills/monthly-show-report/SKILL.md) |
+| Plan five evidence-led episode ideas | Pitch five follow-ups and explain which to record first. | [Next Five Episodes](skills/next-five-episodes/SKILL.md) |
 | See my workspace | Which shows can you see? | [Get Started](skills/get-started/SKILL.md) |
 | Prepare a release | Help me pick up where I left off with this draft. | [Launch an Episode](skills/launch-an-episode/SKILL.md) |
 | Find a line | Where did we talk about our first customer? | [Find Podcast Quotes](skills/find-podcast-quotes/SKILL.md) |
@@ -79,6 +89,10 @@ Continue with the same episode. Try “Use the second moment. Give me a LinkedIn
 | Draft a read from approved sponsor copy | Draft a 30-second read using only the approved claims. | [Sponsor Read Assistant](skills/sponsor-read/SKILL.md) |
 | Improve search titles and descriptions | Which natural search phrase fits this episode and why? | [Podcast SEO](skills/podcast-seo/SKILL.md) |
 | Review the past week and open tasks | What changed this week and what still needs my attention? | [Weekly Producer Report](skills/weekly-producer-report/SKILL.md) |
+| Choose three priorities for today | What should I work on today? | [Morning Briefing](skills/morning-briefing/SKILL.md) |
+| Build and review an eight-part campaign | Build a full campaign for this episode and let me review each piece. | [Campaign Review](skills/campaign-review/SKILL.md) |
+| Compare episodes and plan a growth test | What do my top episodes have in common, and how can I test it? | [Audience Insights](skills/audience-insights/SKILL.md) |
+| Prepare a handoff for the right PodcastAI tool | Help me go from a recording idea to a finished episode. | [Production Plan](skills/production-plan/SKILL.md) |
 
 ## Choose Your Access
 
@@ -114,7 +128,7 @@ When PodcastAI transcribes an episode, it sends the audio to Deepgram, whose spe
 
 - The plugin connects only to PodcastAI, at `https://app.podcastai.com`. It holds no password or key, and runs no code on your computer.
 - PodcastAI receives what your assistant sends to do your work, such as a new title, a transcript search or the words of a post. Posts you approve go to the social accounts you connected.
-- The plugin includes 24 written guides. Each one explains how to use the tools available to your connection.
+- The plugin includes 38 written guides. Each one explains how to use the tools available to your connection.
 
 ## Plugin files
 

@@ -1,9 +1,15 @@
 ---
 name: create-a-promotion-kit
-description: "Draft PodcastAI newsletters, guest blurbs, social captions and copy in chat. For a day-by-day plan use Content Calendar. For two sentences, write exactly two statements and stop. Skip the opening question. Use one transcript fact per sentence. Never invent motives, results or timelines. For posting Shorts use Post Shorts. For a full campaign across formats use Episode Repurposing. Follow the latest requested language. Never promise a release date or imply imminence without evidence."
+description: "Keep notes-only work on the same source through follow-ups. Count explicit reviews only. Draft PodcastAI newsletters, guest blurbs, social captions and copy in chat. For a day-by-day plan use Content Calendar. For two sentences, write exactly two statements and stop. Skip the opening question. Use one transcript fact per sentence. Never invent motives, results or timelines. For posting Shorts use Post Shorts. Use Campaign Review for all eight pieces. Follow the latest requested language. Never promise a release date or imply imminence without evidence."
 ---
 
 # Create a Promotion Kit
+
+Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
+
+Keep the source fixed across follow-ups. If the user requests supplied material only, stay in that mode until they explicitly change the source. Do not look up a matching or default show. A new language, guide, date or channel keeps the original episode. Never import facts from a different episode or a sample that happens to share dates, subject or reservations. If evidence is absent, keep the fact unknown. Use the newest requested output language throughout, including headings. Keep exact quotations and approved wording in their original language unless asked to translate them.
+
+Track reviews only from the user's explicit words for this episode and version. All pieces begin as unreviewed drafts. “Keep”, “unchanged”, “looks good” and silence do not mark an item reviewed. Editing any part of a piece removes its review. Excluded pieces do not count. Never infer review from a previous assistant summary or a click that is invisible in chat. If asked about preserved reviews, list only the explicitly reviewed items and their count. Keep unchanged drafts separate.
 
 Use the language of the latest request for every deliverable, label and note unless the user explicitly selected a different output language. Prior turns and source excerpts can be in another language. For an undated draft, omit timing promises such as “coming soon”, “this week” or “out now”. Check links and release wording separately.
 

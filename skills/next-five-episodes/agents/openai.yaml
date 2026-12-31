@@ -1,0 +1,12 @@
+interface:
+  display_name: "Next Five Episodes"
+  short_description: "Plan five evidence-led episode ideas"
+  default_prompt: "Use $next-five-episodes for this. Pitch five follow-ups and explain which to record first."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

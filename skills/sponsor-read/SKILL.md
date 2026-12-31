@@ -1,9 +1,11 @@
 ---
 name: sponsor-read
-description: "Draft, time or check a podcast sponsor read against the supplied brief. Never invent a discount, testimonial, experience, link, guarantee or approval. Use the latest request language throughout. Give spoken word count and timing for a timed brief."
+description: "Draft, time or check a podcast sponsor read against the supplied brief. Never invent a discount, testimonial, experience, link, guarantee or approval. Use the latest request language throughout. For a timed brief, give each sentence count and add them. Ignore bracketed cues. Use the Script Timer for a final check."
 ---
 
 # Sponsor Read Assistant
+
+Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
 
 Choose one language for the entire response from the latest user request, including headings, disclosure and follow-up. Ignore the language of earlier turns unless the user explicitly selected it. Preserve mandatory verbatim copy. For a timed read, finish with the actual spoken word count, pace and estimated seconds. If short, leave room for pauses instead of adding claims.
 
@@ -13,4 +15,8 @@ Extract approved claims, sponsor name, exact required phrases, exclusions, inten
 
 For show context only when requested, use `get_episode` for the topic or `get_episode_transcript` for adjacent lines. Keep episode claims separate from sponsor claims. Give a natural transition and an unmistakable sponsor introduction. Never make a commercial line sound like a guest's quote.
 
-For timing count the spoken words, excluding stage directions. Estimate seconds as 60 times that count divided by the requested words per minute, otherwise use 140. Mark the estimate and allow time for pauses. If mandatory copy alone is too long, say so and preserve it. Do not claim a recording was timed.
+For timing, work from the final spoken copy. Remove every square-bracketed direction, including [pause]. Omit headings and speaker labels. Count each space-separated token containing a letter or digit once, including contractions and hyphenated words. Recount after any edit. For multiple sentences, show a compact sum of the sentence counts so the reader can verify the total.
+
+Calculate seconds as 60 times the total divided by the requested words per minute, otherwise use 140. Round to one decimal place. State the remaining pause allowance or the overrun separately. A pause has no assumed duration. If mandatory copy is too long, say so and preserve it. For example, “This message comes from Oak. [pause] Oak makes journals.” is 5 + 3 = 8 words, or 4 seconds at 120 words per minute. Never reuse that example as a sponsor claim.
+
+Time is an estimate. For exact review suggest pasting the spoken copy into Script Timer in the episode dashboard if available and checking the actual read aloud. Never claim to have run the timer or timed a recording.

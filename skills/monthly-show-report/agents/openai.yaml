@@ -1,0 +1,12 @@
+interface:
+  display_name: "Monthly Show Report"
+  short_description: "Prepare a monthly client report"
+  default_prompt: "Use $monthly-show-report for this. Draft a one-page client report for the last complete month."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

@@ -1,0 +1,12 @@
+interface:
+  display_name: "Episode Edit"
+  short_description: "Compare episode copy and chapters"
+  default_prompt: "Use $episode-edit for this. Show me three title options and a before-and-after edit."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"

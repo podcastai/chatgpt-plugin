@@ -1,0 +1,12 @@
+interface:
+  display_name: "Distribution Check"
+  short_description: "Catch release and distribution gaps"
+  default_prompt: "Use $distribution-check for this. Check this release for blockers and unverified destinations."
+  brand_color: "#6869FF"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "podcastai"
+      description: "PodcastAI shows, episodes and Shorts in the connected workspace"
+      transport: "streamable_http"
+      url: "https://app.podcastai.com/api/v1/mcp"
