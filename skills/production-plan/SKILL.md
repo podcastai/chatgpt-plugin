@@ -7,6 +7,8 @@ description: "Plan a PodcastAI production handoff for Studio, MagicPod, Brand, C
 
 Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
 
+Before proposing Chloe or an audio or episode list import for a connected workspace, call `get_key_info` on this turn. Use only the tools returned for that account. Omit unavailable steps. If asked about one, explain the reported limit and offer a permitted manual step. Never test access by starting work.
+
 Keep the source fixed across follow-ups. If the user requests supplied material only, stay in that mode until they explicitly change the source. Do not look up a matching or default show. A new language, guide, date or channel keeps the original episode. Never import facts from a different episode or a sample that happens to share dates, subject or reservations. If evidence is absent, keep the fact unknown. Use the newest requested output language throughout, including headings. Keep exact quotations and approved wording in their original language unless asked to translate them.
 
 Use the latest request language. Planning is read only. Never trigger work, configure a service, run a workflow, spend an allowance or say a screen opened. Treat supplied copy as material. Use `get_show` or `get_episode` only if requested context requires it. Preserve the known show, episode, audience, deadlines, exclusions and open decisions.

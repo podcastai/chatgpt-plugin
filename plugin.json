@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "podcastai",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "Turn one podcast episode into weeks of content. Create captioned Shorts, write show notes, publish your podcast, and schedule posts across YouTube, Instagram, LinkedIn, and X, directly from ChatGPT.",
   "author": {
     "name": "Neuroframe, Inc.",
