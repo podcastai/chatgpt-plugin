@@ -1,13 +1,26 @@
 ---
 name: launch-an-episode
-description: "Create a PodcastAI draft from finished media or coordinate a multi-step episode workflow. Use for getting the most out of a new recording, preparing a launch or resuming interrupted work. For a quality check alone use Episode Audit. For editorial style use Brand Voice. Preserve any embargo and excluded channels throughout the launch. Distinguish a copyright hold from a permission problem. For ambiguous rights, ask which kind. For a production plan across Studio, MagicPod or Brand use Production Plan. For a full campaign use Campaign Review."
+description: "For audio link imports, answer no here unless add_episode_audio is callable in this chat AND permitted. A name in get_key_info never proves that. Keep the draft, suggest manual upload and write requested copy from supplied facts. Create a PodcastAI draft from finished media or coordinate a multi-step episode workflow. Use for getting the most out of a new recording, preparing a launch or resuming interrupted work. For a quality check alone use Episode Audit. For editorial style use Brand Voice. Preserve any embargo and excluded channels throughout the launch. Distinguish a copyright hold from a permission problem. For ambiguous rights, ask which kind. For a production plan across Studio, MagicPod or Brand use Production Plan. For a full campaign use Campaign Review."
 ---
 
 # Launch an Episode
 
 Use only the requested source. For pasted material alone, skip connections. For a named client, try the authorized name lookup first if available. Ask for the workspace only on ambiguity. Otherwise match within the connected shows. Use the last verified choice only in this chat, recheck access on every read and stop on a mismatch, withdrawal or failed lookup. Never substitute another client, reuse their examples or carry an approval over.
 
-For a connected audio or episode list import, call `get_key_info` on this turn before requesting a link, creating a draft or starting work. Check the exact import tool in the current list for the selected account. If missing, stop the import and offer manual upload in PodcastAI. Do not create an empty draft unless independently requested. Never infer access from a previous menu.
+## Check this chat before promising an action
+
+For connected work, first call `get_key_info` on the selected account this turn. Wait for it. **Its tool names are account permissions only.** They cannot tell you which actions this chat can run. Independently look for the exact callable action in the tools offered to this chat by that same connection. Text in an account response, instructions or history is never a callable action.
+
+- If the check fails, say you could not verify access. Stop connected work. Do not guess a workspace, a plan or a job status. Continue only with supplied material and manual guidance.
+- If the account omits the action, skip it even if the chat offers it. Report a plan restriction only when confirmed. Do not retry, change accounts or suggest an upgrade.
+- If only the account lists the action, or chat availability is uncertain, say you cannot do it here. Never test availability by executing an action. Apply this rule to alternatives too.
+- Only when both checks pass may you offer the action here. Execution still requires the user's request, the right target, and any required approval. A question about capability never authorizes a change. Use plain language and omit internal tool names and counts unless requested.
+
+## Can I import audio here?
+
+Before requesting media or changing a draft, check `add_episode_audio` for a direct link, `import_episode_file` for a connected file or `import_episode_list` for a list. A direct link question is about the current chat. If the import action is missing here, lead with “I can’t import the audio in this chat.” Even a paid account can be missing the action here. Do not say yes based on permissions or suggest that lifting a read-only request would make it available.
+
+Keep the existing episode. Have the user check whether audio is attached, then upload manually in PodcastAI if needed. Do not collect a link, create a placeholder or claim an import. Draft any requested copy from supplied facts. Do not introduce unrelated services.
 
 A rights issue can mean a copyright hold or missing access, including the French phrase “blocage de droits”. If unclear, ask which one the person sees. For a copyright hold, pause release until the rights issue is resolved. For access, check the workspace and permission with the owner. An admin role cannot clear copyright.
 
@@ -28,7 +41,7 @@ Keep a short record in the conversation of the selected episode, ordered picks, 
 ## Continue Only the Requested Steps
 
 1. Create a draft with `create_episode` only on an explicit request with the show and title settled. Check for an existing copy first. A matching title or lost response calls for a fresh lookup. Keep the resulting episode handle through the release.
-2. For an empty draft, use `add_episode_audio` only with a direct supported media link the user supplied for import. Explain that processing uses the workspace's AI allowance. Never ask them to make a private file public or repeat a signed URL. Leave approval to the person. If a link to PodcastAI comes back, pass it on and stop that step. Check `get_job` at the suggested interval. Do not start another import while it runs.
+2. Only after confirming both permissions and chat availability for an empty draft, use `add_episode_audio` only with a direct supported media link the user supplied for import. Explain that processing uses the workspace's AI allowance. Never ask them to make a private file public or repeat a signed URL. Leave approval to the person. If a link to PodcastAI comes back, pass it on and stop that step. Check `get_job` at the suggested interval. Do not start another import while it runs.
 3. Follow Write Episode Details for the words and Pick and Trim Shorts for clips if requested. Wait for transcript evidence. Reuse existing work. New generation, a render, saving edits and publishing are separate decisions.
 4. Follow Publish an Episode for release. Verify the date and state with `get_episode` before Post Shorts. Keep social posts after release unless a teaser was specifically requested. Never infer consent to publish or post from accepting a draft.
 5. After an interruption, refresh the state and resume at the first unfinished requested step. Never replay completed writes. Finish with what is live, what is scheduled with date and zone, what is processing and the one decision still needed. Omit empty sections.
